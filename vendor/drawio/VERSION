@@ -1,0 +1,8 @@
+version=31.4.5
+upstream=https://github.com/jgraph/drawio
+upstreamLicense=Apache-2.0
+vendoredFrom=@guowenzhang/dsh-drawioedit@1.3.1 (editor/ static webapp)
+vendoredAt=2026-12-14
+tarballSha256=61d8a9a59d9ea4fc7499c06962f5b9194863c292d8680501414549d8a04e3e2d
+appMinSha256=72d9e5681c657186b6eef56fb6908132d831a490eede72a7ce20e244c57abb5b
+notes=Trimmed upstream webapp. No Java servlets, cloud integrations, service worker, or online templates. See NOTICE and LICENSE in this directory.

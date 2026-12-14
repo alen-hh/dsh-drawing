@@ -1,0 +1,72 @@
+{
+  "name": "dsh-drawing",
+  "version": "0.4.1",
+  "license": "MIT",
+  "author": "Alen Hu",
+  "type": "module",
+  "description": "在右侧栏打开画布，在 Excalidraw 与 draw.io 之间切换，画好的 PNG 一键加入消息附件。",
+  "homepage": "https://github.com/alen-hh/dsh-drawing#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alen-hh/dsh-drawing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alen-hh/dsh-drawing/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "excalidraw",
+    "drawio",
+    "whiteboard",
+    "diagram"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.drawio.js",
+    "client.excalidraw.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "LICENSE",
+    "README.md",
+    "README.zh.md",
+    "vendor/drawio",
+    "THIRD_PARTY_NOTICES.md",
+    "src",
+    "scripts",
+    "test",
+    "icon.svg"
+  ],
+  "scripts": {
+    "build": "node scripts/build-editors.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-commands"
+      ]
+    }
+  },
+  "devDependencies": {
+    "@drawio/react": "0.1.0",
+    "@excalidraw/excalidraw": "0.18.1",
+    "esbuild": "0.25.12"
+  }
+}

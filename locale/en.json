@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Drawing",
+    "description": "Type /draw (the 绘画 row shows the gray draw alias, like 询问 ask) to open the drawing panel in the right Sidebar while the chat stays usable. The first and default tab is Excalidraw; a second tab switches to draw.io. Both use local editors bundled with the plugin and call no online service; draw.io's editor files are served only from a loopback address on this machine. In both modes, Add to message exports the canvas as a PNG into the current message attachments and keeps the panel open. Nothing is sent automatically and nothing is written to the session log."
+  }
+}

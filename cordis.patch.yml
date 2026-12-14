@@ -1,0 +1,6 @@
+# 绘画：在输入框用 /draw 打开右侧栏画布（Excalidraw 默认 / draw.io），把结果加入消息附件。
+# Host 半启动本地 draw.io 静态服务并暴露地址发现路由；Client 半注册指令、右侧栏页面与两个 Tab。
+- insert:
+    - id: drawing
+      name: 'dsh-drawing'
+      config: {}
